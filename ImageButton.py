@@ -13,4 +13,5 @@ class ImageButton(Button):
 
         self.label = label
         self.row = row
-        self.col = col   
+        self.col = col
+        self.is_pressed = False  # explicitly initialize per instance

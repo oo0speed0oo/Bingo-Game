@@ -1,12 +1,7 @@
 class BingoLogic:
     def __init__(self, size):
-        self.size = size  # For 3x3 or 4x4 boards
-        self.pressed = []
-        for row in range(size):
-            new_row = []
-            for col in range(size):
-                new_row.append(False)
-            self.pressed.append(new_row)
+        self.size = size
+        self.pressed = [[False for _ in range(size)] for _ in range(size)]
 
     def mark_pressed(self, row, col):
         self.pressed[row][col] = True
@@ -39,4 +34,3 @@ class BingoLogic:
         if all(self.pressed[i][self.size - 1 - i] for i in range(self.size)):
             return True
         return False
-
