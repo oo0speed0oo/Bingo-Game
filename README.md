@@ -1,8 +1,15 @@
 # Bingo Maker 🎱
 
-> *A classroom bingo game built by a teacher, for teachers.*
+> *A classroom bingo game built by a teacher, for teachers. Early prototype.*
 
-Bingo Maker is a Python desktop app that turns any folder of images into a live, playable bingo game. The teacher controls the caller screen — the app displays images one by one with text-to-speech — while students tap matching images on their bingo grid. Built for real English classrooms in Japan and tested with real students.
+Bingo Maker is a Python desktop app that turns any folder of images into a live, playable bingo game. The teacher controls the caller screen — the app displays images one by one with text-to-speech — while students tap matching images on their bingo grid. Built for my English classes. **Status: early prototype.** Solo Game works; group play and the grid maker are marked "Coming Soon" in the menu.
+
+
+---
+
+## 📸 Screenshots
+
+Real screenshots of the program running, with simple drawings as the pictures: https://212english.com/portfolio/bingo-maker.html
 
 ---
 
@@ -47,8 +54,8 @@ Bingo Maker is a Python desktop app that turns any folder of images into a live,
 
 ```bash
 # Clone the repo
-git clone https://github.com/oo0speed0oo/Bingo-maker.git
-cd Bingo-maker
+git clone https://github.com/oo0speed0oo/Bingo-Game.git
+cd Bingo-Game
 
 # Install dependencies
 pip install kivy pyttsx3
@@ -66,7 +73,7 @@ python main.py
 ## 📁 Project Structure
 
 ```
-Bingo-maker/
+Bingo-Game/
 ├── main.py            # App entry point, screen manager setup
 ├── MainMenu.py        # Main menu screen (Solo / Group / Create)
 ├── soloMenu.py        # Grid size + image source selection
@@ -101,4 +108,4 @@ Bingo-maker/
 Built this for my own students. If you're a teacher, feel free to use it.
 
 - GitHub: [@oo0speed0oo](https://github.com/oo0speed0oo)
-- Email: Mpfx01@gmail.com
+- Email: mpfx01@gmail.com
